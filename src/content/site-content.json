@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "title": "Next Generation Kids | Play. Learn. Grow.",
+    "description": "Next Generation Kids — A warm, joyful preschool where little learners explore, make friends, and grow with love. Schedule a campus tour today.",
+    "themeColor": "#fcfaf1",
+    "favicon": "assets/next-generation-kids-favicon.svg"
+  },
+  "brand": {
+    "name": "Next Generation Kids",
+    "tagline": "Play · Learn · Grow",
+    "footerTagline": "Little Steps Today, Great Futures Tomorrow.",
+    "logo": "assets/next-generation-kids-logo-custom.svg",
+    "logoAlt": "Next Generation Kids Preschool logo"
+  },
+  "contact": {
+    "phone": "+91 98765 43210",
+    "phoneHref": "tel:+919876543210",
+    "hours": "Mon – Sat: 8:30 AM – 4:00 PM",
+    "address": "Next Generation Kids Campus, Your City",
+    "email": "admissions@nextgenerationkids.in",
+    "whatsappNumber": "919876543210",
+    "mapUrl": "#contact"
+  },
+  "navigation": {
+    "items": [
+      { "label": "Home", "href": "#home" },
+      {
+        "label": "About Us",
+        "href": "#about",
+        "children": [
+          { "label": "Our Story & Values", "href": "#about", "description": "Warmth, care & child-first learning" },
+          { "label": "Why Families Choose Us", "href": "#stats", "description": "Safe spaces & caring educators" },
+          { "label": "Parent Testimonials", "href": "#testimonials", "description": "Stories from happy families" }
+        ]
+      },
+      {
+        "label": "Curriculum",
+        "href": "#approach",
+        "children": [
+          { "label": "Learning Pillars", "href": "#approach", "description": "Creative, curious, active & social" },
+          { "label": "A Day at School", "href": "#rhythm", "description": "Balanced play, stories & discovery" }
+        ]
+      },
+      {
+        "label": "Programs",
+        "href": "#programs",
+        "children": [
+          { "label": "Playgroup (1.8 – 2.5 yrs)", "href": "#programs", "programFilter": "Playgroup", "description": "Gentle social play & routines" },
+          { "label": "Nursery (2.5 – 3.5 yrs)", "href": "#programs", "programFilter": "Nursery", "description": "Language, art & joyful curiosity" },
+          { "label": "LKG & UKG (3.5 – 5.5 yrs)", "href": "#programs", "programFilter": "LKG", "description": "Confident school readiness" }
+        ]
+      },
+      {
+        "label": "Parent Resources",
+        "href": "#resources",
+        "children": [
+          { "label": "Safety & Communication", "href": "#resources", "description": "Daily updates & campus care" },
+          { "label": "Frequently Asked Questions", "href": "#faq", "description": "Admissions, timings & visits" }
+        ]
+      },
+      { "label": "Contact Us", "href": "#contact" }
+    ],
+    "ctaLabel": "Schedule a Tour",
+    "ctaHref": "#campus"
+  },
+  "hero": {
+    "eyebrow": "A happy place to begin",
+    "titleLine1": "Rooted in Care,",
+    "titleLine2Prefix": "Growing with ",
+    "titleHighlight": "Love",
+    "subtitle": "A warm, joyful preschool where little learners explore, make friends, and grow with confidence.",
+    "primaryCta": {
+      "label": "Schedule a Tour",
+      "href": "#campus"
+    },
+    "secondaryCta": {
+      "label": "Explore Programs",
+      "href": "#programs"
+    },
+    "image": "assets/preschool-classroom.png",
+    "imageAlt": "Smiling teacher and preschool children exploring colorful building blocks together in a sunny classroom",
+    "floatingBadge": {
+      "emoji": "🌱",
+      "title": "Admissions Open",
+      "subtitle": "Playgroup · Nursery · LKG · UKG"
+    },
+    "trust": {
+      "heading": "Trusted by:",
+      "ratingText": "Over 120+ happy families",
+      "ratingStars": 5,
+      "accreditationTitle": "Safe & Caring Early Learning",
+      "accreditationSub": "CCTV-Enabled · Trained Educators"
+    }
+  },
+  "stats": [
+    { "value": 120, "suffix": "+", "label": "Happy Families", "icon": "♥" },
+    { "value": 8, "suffix": ":1", "label": "Child-to-Educator Care", "icon": "☺" },
+    { "value": 4, "suffix": "", "label": "Age-Tailored Programs", "icon": "★" },
+    { "value": 100, "suffix": "%", "label": "Play-Based Discovery", "icon": "✿" }
+  ],
+  "programs": {
+    "eyebrow": "GROWING AT THEIR OWN PACE",
+    "title": "Programs for Every Stage",
+    "subtitle": "Thoughtfully planned experiences that turn every school day into an adventure in curiosity and kindness.",
+    "items": [
+      {
+        "id": "playgroup",
+        "name": "Playgroup",
+        "age": "1.8 – 2.5 Years",
+        "badgeColor": "peach",
+        "image": "assets/playgroup-icon.svg",
+        "imageAlt": "Friendly teddy bear illustration for Playgroup",
+        "summary": "A gentle first step from home into social play, music, movement, and comforting daily routines.",
+        "highlights": ["Sensory play & songs", "Motor skills & bonding", "Warm transition support"],
+        "ctaLabel": "Book a Playgroup Tour",
+        "selectValue": "Playgroup"
+      },
+      {
+        "id": "nursery",
+        "name": "Nursery",
+        "age": "2.5 – 3.5 Years",
+        "badgeColor": "sage",
+        "image": "assets/nursery-icon.svg",
+        "imageAlt": "Colorful artist palette illustration for Nursery",
+        "summary": "Building language, imagination, and early curiosity through stories, art, and hands-on discovery.",
+        "highlights": ["Early phonics & stories", "Art, rhythm & nature", "Sharing & friendship"],
+        "ctaLabel": "Book a Nursery Tour",
+        "selectValue": "Nursery"
+      },
+      {
+        "id": "lkg-ukg",
+        "name": "LKG & UKG",
+        "age": "3.5 – 5.5 Years",
+        "badgeColor": "sky",
+        "image": "assets/school-books-icon.svg",
+        "imageAlt": "Colorful stack of books illustration for LKG and UKG",
+        "summary": "Growing independence, joyful literacy, early numeracy, and confidence for primary school readiness.",
+        "highlights": ["Reading & number sense", "Project-based thinking", "Stage & social confidence"],
+        "ctaLabel": "Book a KG Tour",
+        "selectValue": "LKG"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "WELCOME TO OUR LITTLE WORLD",
+    "titlePrefix": "Where little minds ",
+    "titleHighlight": "grow big dreams.",
+    "description": "At Next Generation Kids, childhood is celebrated. We create a warm, sunlit, home-like space where children ask questions freely, build genuine friendships, and blossom at their own joyful pace.",
+    "image": "assets/preschool-classroom.png",
+    "imageAlt": "Teacher guiding young learners at a wooden activity table",
+    "floatingTag": "Joyful Classrooms",
+    "pillars": [
+      {
+        "icon": "♡",
+        "title": "Care & Safety First",
+        "description": "Warm educators, child-friendly rooms, and attentive supervision all day."
+      },
+      {
+        "icon": "✦",
+        "title": "Hands-On Play Learning",
+        "description": "Purposeful toys, blocks, art, music, and sensory corners that spark wonder."
+      },
+      {
+        "icon": "☺",
+        "title": "Confidence for Life",
+        "description": "Encouraging kindness, independence, communication, and happy resilience."
+      }
+    ],
+    "ctaLabel": "Come Meet Our Team",
+    "ctaHref": "#campus"
+  },
+  "approach": {
+    "eyebrow": "LITTLE EXPERIENCES, LIFELONG FOUNDATIONS",
+    "title": "Learning that feels like childhood",
+    "subtitle": "Every activity blends warmth, creativity, and foundational early-years milestones.",
+    "items": [
+      {
+        "icon": "🎨",
+        "tone": "peach",
+        "title": "Creative Expression",
+        "description": "Painting, clay, music, storytelling, and imaginative role play every week."
+      },
+      {
+        "icon": "🔍",
+        "tone": "sage",
+        "title": "Curious Discovery",
+        "description": "Nature walks, sorting games, puzzles, and joyful hands-on exploration."
+      },
+      {
+        "icon": "☀️",
+        "tone": "sky",
+        "title": "Active Little Learners",
+        "description": "Movement, yoga, outdoor play, and fine-motor confidence builders."
+      },
+      {
+        "icon": "💛",
+        "tone": "lavender",
+        "title": "Social Confidence",
+        "description": "Turn-taking, empathy, joyful speaking, and caring for one another."
+      }
+    ]
+  },
+  "rhythm": {
+    "eyebrow": "A GENTLE DAILY FLOW",
+    "title": "A Happy Day at Next Generation Kids",
+    "steps": [
+      { "time": "9:00 AM", "title": "Warm Welcome & Free Play", "detail": "Hugs, smiles, wooden blocks & settling-in corners." },
+      { "time": "9:45 AM", "title": "Circle Time & Songs", "detail": "Good morning songs, calendar, rhymes & weather talk." },
+      { "time": "10:30 AM", "title": "Snack & Social Time", "detail": "Healthy bites, clean habits & friendly chats." },
+      { "time": "11:15 AM", "title": "Theme & Creative Lab", "detail": "Art, early literacy, math play & sensory discovery." },
+      { "time": "12:15 PM", "title": "Story, Movement & Goodbye", "detail": "Puppet tales, outdoor play & cheerful reflections." }
+    ]
+  },
+  "resources": {
+    "eyebrow": "PARTNERING WITH PARENTS",
+    "title": "Parent Resources & Care",
+    "subtitle": "Peace of mind starts with clear communication, thoughtful safety, and genuine partnership.",
+    "cards": [
+      {
+        "icon": "📲",
+        "title": "WhatsApp Updates",
+        "description": "Quick campus updates, event reminders, and easy communication with our admissions team."
+      },
+      {
+        "icon": "🛡️",
+        "title": "Safe Campus Promise",
+        "description": "Supervised entry, hygienic classrooms, sanitized toys, and caring trained staff."
+      },
+      {
+        "icon": "🌿",
+        "title": "Balanced Routines",
+        "description": "Thoughtful blend of calm story moments, active play, snack breaks, and gentle guidance."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "WORDS FROM OUR FAMILIES",
+    "title": "Why Parents Love Us",
+    "items": [
+      {
+        "quote": "Our daughter runs happily into school every morning. The teachers are so gentle, patient, and always keep us updated.",
+        "author": "Priya & Karthik S.",
+        "role": "Nursery Parents",
+        "stars": 5
+      },
+      {
+        "quote": "Such a warm, clean, and joyful campus! We saw huge growth in our son's confidence, vocabulary, and social skills within months.",
+        "author": "Meena R.",
+        "role": "Playgroup Parent",
+        "stars": 5
+      },
+      {
+        "quote": "Next Generation Kids truly balances love and learning. Their play-based approach makes early reading and numbers feel effortless.",
+        "author": "Arun V.",
+        "role": "UKG Parent",
+        "stars": 5
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "QUICK ANSWERS",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "How can we schedule a campus visit?",
+        "answer": "Fill out the Schedule a Tour form on this page or message us directly on WhatsApp. Your request is instantly saved for our admissions team and we confirm your slot promptly."
+      },
+      {
+        "question": "What age groups do you welcome?",
+        "answer": "We offer Playgroup (1.8 – 2.5 years), Nursery (2.5 – 3.5 years), LKG (3.5 – 4.5 years), and UKG (4.5 – 5.5 years)."
+      },
+      {
+        "question": "Will I receive an instant confirmation after submitting?",
+        "answer": "Yes! Once you submit the form, your details are recorded in our admissions sheet and you can receive an instant WhatsApp confirmation and auto-reply."
+      },
+      {
+        "question": "Can we visit with our child?",
+        "answer": "Of course! We love welcoming parents and little ones together so your child can explore the classroom and meet our caring educators."
+      }
+    ]
+  },
+  "campus": {
+    "eyebrow": "A FIRST VISIT STARTS A BIG ADVENTURE",
+    "title": "Come Visit Our Campus",
+    "description": "Bring your little one along. Meet our caring educators, explore our sunlit learning spaces, and get all your admissions questions answered in person.",
+    "checklist": [
+      "Meet our warm & caring educators",
+      "Tour bright, play-friendly classrooms",
+      "Explore age-wise programs & timings",
+      "Get personalized admissions guidance"
+    ],
+    "whatsappCtaLabel": "Quick Chat on WhatsApp",
+    "form": {
+      "title": "Schedule Your Campus Tour",
+      "subtitle": "Share your details — we save it instantly and notify our team on WhatsApp.",
+      "submitLabel": "Request Campus Visit",
+      "submittingLabel": "Saving & Sending…",
+      "footnote": "Your enquiry is safely recorded in our admissions sheet. We will confirm your visit on WhatsApp/call.",
+      "fields": {
+        "parentName": { "label": "Parent / Guardian Name", "placeholder": "Your full name" },
+        "phone": { "label": "WhatsApp / Mobile Number", "placeholder": "+91 98765 43210" },
+        "childName": { "label": "Child's Name", "placeholder": "Little learner's name" },
+        "childAge": {
+          "label": "Child's Age",
+          "placeholder": "Select age",
+          "options": ["Below 2 years", "2 – 3 years", "3 – 4 years", "4 – 5 years", "5 – 6 years"]
+        },
+        "program": {
+          "label": "Program Interested In",
+          "placeholder": "Choose a program",
+          "options": ["Playgroup", "Nursery", "LKG", "UKG", "Need guidance"]
+        },
+        "visitDate": { "label": "Preferred Visit Date" },
+        "visitTime": {
+          "label": "Preferred Time Slot",
+          "placeholder": "Choose a time",
+          "options": ["Morning (9:00 AM – 11:00 AM)", "Midday (11:00 AM – 1:00 PM)", "Afternoon (2:00 PM – 4:00 PM)"]
+        },
+        "message": { "label": "Anything you'd like us to know?", "placeholder": "Optional notes, questions, or sibling info" }
+      }
+    }
+  },
+  "contactSection": {
+    "eyebrow": "LET'S START A CONVERSATION",
+    "title": "We'd love to meet you.",
+    "description": "Have a question about admissions, timings, or our joyful curriculum? Reach out anytime.",
+    "cards": [
+      { "label": "Call Us", "type": "phone", "icon": "☎" },
+      { "label": "WhatsApp", "type": "whatsapp", "icon": "💬" },
+      { "label": "Visit Us", "type": "address", "icon": "⌖" },
+      { "label": "Email", "type": "email", "icon": "✉" }
+    ]
+  },
+  "footer": {
+    "quickLinksTitle": "Explore",
+    "contactTitle": "Get in Touch",
+    "copyrightHolder": "Next Generation Kids"
+  },
+  "whatsapp": {
+    "widgetTitle": "Next Generation Kids",
+    "widgetStatus": "Instant auto-reply · Online",
+    "greeting": "Hi there! 👋 Welcome to Next Generation Kids. Tap a quick option below or chat with us on WhatsApp:",
+    "fabLabel": "Chat with us on WhatsApp",
+    "continueButton": "Open Full WhatsApp Chat",
+    "prefilledUserMessage": "Hello Next Generation Kids! I would like to know more about admissions and schedule a campus tour.",
+    "autoReplyTemplates": {
+      "parentConfirmation": "Hello {{parentName}}! 🌟 Thank you for reaching out to Next Generation Kids for {{childName}} ({{program}}).\n\nWe received your campus visit request:\n📅 Date: {{visitDate}}\n⏰ Time: {{visitTime}}\n\nOur admissions team will confirm your slot shortly. Reply with FEES, TIMINGS, PROGRAMS, or LOCATION anytime for instant info!",
+      "adminNotification": "🔔 *New Campus Visit Enquiry — Next Generation Kids*\n\n👤 Parent: {{parentName}}\n📱 Phone: {{phone}}\n🧒 Child: {{childName}} ({{childAge}})\n🎒 Program: {{program}}\n📅 Preferred Date: {{visitDate}}\n⏰ Preferred Time: {{visitTime}}\n📝 Note: {{message}}\n🌐 Source: {{source}}"
+    },
+    "quickReplies": [
+      {
+        "label": "Programs & Ages",
+        "keywords": ["program", "programs", "age", "ages", "class", "playgroup", "nursery", "lkg", "ukg", "course"],
+        "reply": "🎒 *Our Programs at Next Generation Kids:*\n• *Playgroup* (1.8 – 2.5 yrs): Gentle social play & routines\n• *Nursery* (2.5 – 3.5 yrs): Language, art & joyful discovery\n• *LKG & UKG* (3.5 – 5.5 yrs): Early literacy, numeracy & school readiness\n\nReply *TOUR* to schedule a visit!"
+      },
+      {
+        "label": "School Timings",
+        "keywords": ["timing", "timings", "time", "hours", "open", "schedule", "day"],
+        "reply": "⏰ *Campus Hours:* {{hours}}\nWe offer Morning, Midday, and Afternoon tour slots. Reply *TOUR* or use our website form to pick your preferred date!"
+      },
+      {
+        "label": "Fees & Admissions",
+        "keywords": ["fee", "fees", "cost", "price", "admission", "admissions", "enroll", "join", "seat"],
+        "reply": "🌼 Admissions are currently open for Playgroup, Nursery, LKG & UKG! Fee details depend on the program and schedule. Share your child's name & age here or book a campus tour so our coordinator can send the exact fee card."
+      },
+      {
+        "label": "Location",
+        "keywords": ["location", "address", "where", "map", "direction", "directions", "campus"],
+        "reply": "📍 *Visit Us At:* {{address}}\nCall us anytime: {{phone}}\nWe'd love to welcome you and your little one!"
+      },
+      {
+        "label": "Book a Tour",
+        "keywords": ["tour", "visit", "book", "appointment", "meet", "demo"],
+        "reply": "✨ We'd love to show you around! Please reply with:\n1. Parent Name\n2. Child's Name & Age\n3. Program (Playgroup / Nursery / LKG / UKG)\n4. Preferred Date & Time\n\nOr book directly on our website in 30 seconds!"
+      }
+    ],
+    "fallbackReply": "Hello! 👋 Thank you for messaging *Next Generation Kids*. Our instant helper can answer about:\n• *PROGRAMS*\n• *TIMINGS*\n• *FEES*\n• *LOCATION*\n• *TOUR*\n\nJust reply with any keyword above, or our team will message you back shortly!"
+  }
+}

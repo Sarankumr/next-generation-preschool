@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112" role="img" aria-label="Next Generation Kids icon">
+  <defs>
+    <linearGradient id="ngkSun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd54a"/>
+      <stop offset="100%" stop-color="#f59009"/>
+    </linearGradient>
+    <linearGradient id="ngkLeafL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5cc44c"/>
+      <stop offset="100%" stop-color="#2c9225"/>
+    </linearGradient>
+    <linearGradient id="ngkLeafR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3fb838"/>
+      <stop offset="100%" stop-color="#1e7119"/>
+    </linearGradient>
+    <linearGradient id="ngkBook" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b4d96"/>
+      <stop offset="100%" stop-color="#0d2f63"/>
+    </linearGradient>
+  </defs>
+  <circle cx="56" cy="56" r="50" fill="#fff0db"/>
+  <circle cx="56" cy="56" r="50" fill="none" stroke="#f59009" stroke-width="2" stroke-dasharray="6 5" opacity="0.55"/>
+  <path d="M22 62 A34 34 0 0 1 90 62" fill="none" stroke="#1498e6" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M28 62 A28 28 0 0 1 84 62" fill="none" stroke="#f23c86" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="56" cy="57" r="20" fill="url(#ngkSun)"/>
+  <path d="M56 12 l2.8 5.6 6.2.9-4.5 4.4 1.1 6.1-5.6-2.9-5.6 2.9 1.1-6.1-4.5-4.4 6.2-.9z" fill="#ffbc11" stroke="#f59009" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M56 66 C56 52, 44 45, 35 47 C37 58, 46 65, 56 66 Z" fill="url(#ngkLeafL)"/>
+  <path d="M56 66 C56 50, 69 43, 78 46 C76 57, 67 64, 56 66 Z" fill="url(#ngkLeafR)"/>
+  <path d="M56 68 L56 44" stroke="#1e7119" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M18 70 Q37 61 56 70 Q75 61 94 70 L91 86 Q74 78 56 87 Q38 78 21 86 Z" fill="url(#ngkBook)"/>
+  <path d="M23 67 Q39 60 55 68 L55 81 Q39 74 24 81 Z" fill="#fffef9"/>
+  <path d="M89 67 Q73 60 57 68 L57 81 Q73 74 88 81 Z" fill="#fffef9"/>
+  <path d="M56 68 L56 89" stroke="#ffbc11" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 95 Q56 104 84 95" fill="none" stroke="#ffbc11" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,120 @@
+{
+  "terms": {
+    "title": "Terms & Conditions",
+    "lastUpdated": "December 2026",
+    "sections": [
+      {
+        "heading": "1. Admissions & Enrollment Eligibility",
+        "body": "Admission to Next Generation Preschool is subject to seat availability, age eligibility for the selected program (Playgroup, Nursery, LKG, or UKG), and completion of the registration form along with required identification, birth certificate, and up-to-date immunization records."
+      },
+      {
+        "heading": "2. Fees, Installments & Promotional Offers",
+        "body": "Tuition, activity, and learning-kit fees are payable per term before the due date specified in the admission offer letter. Early Bird promotional discounts (such as EARLYBIRD26) apply strictly to new enrollments completed within the stated campaign window and cannot be combined with other fee waivers unless explicitly approved by management."
+      },
+      {
+        "heading": "3. Refund & Withdrawal Policy",
+        "body": "One-time registration and admission fees are non-refundable once a seat is confirmed. Parents requesting withdrawal must submit written notice at least 30 days prior to the start of the upcoming term. Any eligible security deposit refunds are processed within 15 working days after clearance."
+      },
+      {
+        "heading": "4. Attendance, Timings & Late Pickup",
+        "body": "School hours are Monday through Saturday, 8:30 AM – 4:00 PM, with program-specific morning sessions. Parents are requested to drop off and pick up children punctually. In the event of an unavoidable delay, please notify the class coordinator at least 30 minutes in advance."
+      },
+      {
+        "heading": "5. Health, Hygiene & Medical Emergencies",
+        "body": "Children exhibiting fever, vomiting, rashes, or contagious symptoms must remain home until cleared by a physician for at least 24 hours. In the rare event of a medical emergency on campus, school staff will provide immediate first aid, contact parents immediately, and arrange prompt medical care at the nearest partnered clinic."
+      },
+      {
+        "heading": "6. Authorized Pickup & Campus Security",
+        "body": "For every child's safety, students are released exclusively to parents or pre-authorized guardians carrying the official pickup card or verified photo ID. Verbal or last-minute unverified pickup requests will not be entertained."
+      },
+      {
+        "heading": "7. Parent Partnership & Code of Conduct",
+        "body": "We believe in a warm, respectful partnership between parents and educators. Parents are encouraged to share feedback constructively through scheduled PTMs, our coordinator desk, or official communication channels."
+      },
+      {
+        "heading": "8. Media, Photography & Intellectual Property",
+        "body": "All curriculum materials, website graphics, logos, videos, and brand assets belong to Next Generation Preschool and may not be reproduced without written consent. Classroom photography or event videos are shared strictly in accordance with parent consent preferences collected during enrollment."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "December 2026",
+    "sections": [
+      {
+        "heading": "1. Information We Collect",
+        "body": "When you submit an admission enquiry, book a campus tour, or contact us via WhatsApp, we collect your name, phone/WhatsApp number, email address, child's name, age group, preferred program, preferred visit date/time, optional promo code, and any message you share."
+      },
+      {
+        "heading": "2. How We Use Your Information",
+        "body": "Your details are logged securely in our internal admissions register (Google Sheets) and used exclusively to schedule campus tours, respond to parent enquiries, apply valid Early Bird offers, and share relevant admission updates."
+      },
+      {
+        "heading": "3. Child Safety & Sensitive Data",
+        "body": "We treat all child-related records—including emergency contacts, allergy notes, and immunization details—with strict confidentiality. Sensitive information is never displayed publicly or stored on unsecured personal devices."
+      },
+      {
+        "heading": "4. CCTV & Campus Monitoring",
+        "body": "Our campus operates 24/7 CCTV surveillance in classrooms, corridors, and entry/exit zones solely for student safety and staff accountability. Recordings are retained for a limited rolling period and accessed only by authorized school leadership."
+      },
+      {
+        "heading": "5. Third-Party Sharing & Security",
+        "body": "We never sell, rent, or trade parent or child information with third-party advertisers or marketers. Access to enquiry data is restricted strictly to authorized admissions staff using protected accounts."
+      },
+      {
+        "heading": "6. Cookies & Local Preferences",
+        "body": "Our website uses minimal essential browser storage (such as remembering whether you dismissed the offer banner) to improve your browsing experience. We do not deploy intrusive advertising trackers."
+      },
+      {
+        "heading": "7. Your Rights & Data Deletion",
+        "body": "You may request to review, correct, or permanently delete your enquiry record from our admissions register at any time by emailing admissions@nextgenpreschool.edu.in or calling our front desk."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything parents need to know before joining our joyful Next Generation Kids family.",
+    "items": [
+      {
+        "q": "What age groups do you admit?",
+        "a": "We welcome children from 1.5 to 6 years across four stages: Little Lotus Playgroup (1.5–2.5 yrs), Blooming Buds Nursery (2.5–3.5 yrs), Rising Stars LKG (3.5–4.5 yrs), and Future Leaders UKG (4.5–6 yrs)."
+      },
+      {
+        "q": "What is the teacher-to-student ratio?",
+        "a": "We maintain an intimate 1:6 to 1:10 ratio depending on the age group (overall 1:8 average), supported by a dedicated female helper in every classroom so every child receives warm, personal care."
+      },
+      {
+        "q": "How do you ensure child safety on campus?",
+        "a": "Our campus features 24/7 CCTV monitoring, child-safe rounded wooden furniture, sanitized play zones, gated entry, trained staff, and strict authorized-guardian pickup verification."
+      },
+      {
+        "q": "What curriculum and teaching method do you follow?",
+        "a": "We blend Montessori hands-on discovery with modern play-way and early STEM methodologies—focusing on phonics, early numeracy, fine/gross motor skills, creativity, emotional intelligence, and spoken confidence."
+      },
+      {
+        "q": "How does the Early Bird offer (EARLYBIRD26) work?",
+        "a": "New families who register before the campaign deadline receive 15% off the annual registration fee along with our complimentary Discovery Kit. Simply mention or click the offer banner to pre-fill it in your tour enquiry."
+      },
+      {
+        "q": "What are the school timings?",
+        "a": "Our campus is open Monday to Saturday from 8:30 AM to 4:00 PM. Morning sessions run from 9:00 AM until 12:00 PM (Playgroup), 12:30 PM (Nursery), 1:00 PM (LKG), and 1:30 PM (UKG)."
+      },
+      {
+        "q": "Can we tour the campus before enrolling?",
+        "a": "Absolutely! We warmly encourage parents to visit in person. Book a weekday or Saturday morning slot through our Contact page or message us directly on WhatsApp."
+      },
+      {
+        "q": "How do you help shy or first-time toddlers settle in?",
+        "a": "We follow a gentle settling-in period during the first two weeks, starting with shorter welcoming sessions and plenty of one-on-one reassurance until your child feels completely safe and excited to arrive."
+      },
+      {
+        "q": "Are snacks or meals provided, or should we pack them?",
+        "a": "Parents pack a simple, healthy, nut-free snack box and water bottle labeled with the child's name. Our educators encourage clean eating habits and independent hydration throughout the morning."
+      },
+      {
+        "q": "What documents are required for admission?",
+        "a": "You will need a copy of the child's birth certificate, recent passport-size photographs of the child and parents/authorized guardians, address proof, and basic immunization details."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "brandName": "Next Generation Preschool",
+  "shortName": "Next Generation",
+  "sublabel": "PRESCHOOL",
+  "tagline": "Blooming Minds, Bright Futures",
+  "assets": {
+    "primaryLogo": "assets/next-generation-preschool-logo.png",
+    "originalSource": "assets/next-generation-preschool-logo.jpg",
+    "favicon": "assets/next-generation-preschool-favicon.svg",
+    "dimensions": { "width": 674, "height": 555, "aspectRatio": "1.21:1" },
+    "background": "transparent"
+  },
+  "emblem": {
+    "concept": "Blooming lotus flower symbolizing gentle growth, nurturing care, and radiant potential",
+    "elements": [
+      { "name": "Center Gold Petals & Star", "color": "#CFA53B", "meaning": "Excellence, curiosity, and bright beginnings" },
+      { "name": "Outer Coral Rose Petals", "color": "#E06B72", "meaning": "Warmth, love, empathy, and joyful childhood" },
+      { "name": "Two Reaching Children", "colors": ["#CFA53B", "#E06B72"], "meaning": "Every child growing together with confidence" },
+      { "name": "Twin Botanical Leaves", "color": "#1E6F62", "meaning": "Grounded care, safety, and natural growth" }
+    ]
+  },
+  "palette": {
+    "navy": "#0F2341",
+    "navyDeep": "#0A1930",
+    "navySoft": "#ECF0F6",
+    "teal": "#1E6F62",
+    "tealDeep": "#15544A",
+    "tealSoft": "#EAF3F1",
+    "gold": "#CFA53B",
+    "goldLight": "#DFBE65",
+    "goldSoft": "#FAF3DF",
+    "rose": "#E06B72",
+    "roseDeep": "#C45057",
+    "roseSoft": "#FCEEEF",
+    "ivory": "#FCFBF7",
+    "cream": "#F6F1E7",
+    "surface": "#FFFEFC",
+    "muted": "#516070",
+    "border": "#E6DEC9"
+  },
+  "typography": {
+    "display": {
+      "family": "Lora",
+      "fallback": "Georgia, serif",
+      "weights": [500, 600, 700],
+      "usage": "Hero headline, section titles, card headings — echoes the refined serif in NEXT GENERATION"
+    },
+    "body": {
+      "family": "Nunito",
+      "fallback": "system-ui, sans-serif",
+      "weights": [400, 500, 600, 700, 800],
+      "usage": "Body copy, buttons, navigation, forms, and PRESCHOOL-style spaced eyebrows"
+    }
+  },
+  "uiUsage": {
+    "headerBackground": "#FCFBF7",
+    "topBarBackground": "#1E6F62",
+    "primaryButton": "#1E6F62",
+    "primaryButtonOutline": "#CFA53B",
+    "heroHighlightStroke": "#E06B72",
+    "footerBackground": "#0F2341",
+    "footerLogoBadge": "#FFFEFC",
+    "clearSpaceRule": "Maintain at least 12px padding around the logo on light surfaces; place inside a warm ivory rounded badge on dark surfaces."
+  },
+  "videos": [
+    {
+      "id": "campus-1",
+      "src": "assets/videos/campus-moment-1.mp4",
+      "title": "Outdoor Play & Joyful Smiles",
+      "category": "Outdoor Fun",
+      "duration": "0:12",
+      "caption": "Active outdoor play that builds balance, courage, and big happy giggles."
+    },
+    {
+      "id": "campus-2",
+      "src": "assets/videos/campus-moment-2.mp4",
+      "title": "Friendship & Celebration Play",
+      "category": "Social Play",
+      "duration": "0:09",
+      "caption": "Cozy group playtime where little learners share toys, laugh, and build bonds."
+    },
+    {
+      "id": "campus-3",
+      "src": "assets/videos/campus-moment-3.mp4",
+      "title": "Hands-On Sensory Discovery",
+      "category": "Creative Lab",
+      "duration": "0:14",
+      "caption": "Colorful clay and tactile activities that strengthen fine motor skills and focus."
+    },
+    {
+      "id": "campus-4",
+      "src": "assets/videos/campus-moment-4.mp4",
+      "title": "Imaginative Role Play",
+      "category": "Imagination",
+      "duration": "0:05",
+      "caption": "Pretend doctor play that nurtures empathy, storytelling, and social confidence."
+    },
+    {
+      "id": "campus-5",
+      "src": "assets/videos/campus-moment-5.mp4",
+      "title": "Guided Classroom Learning",
+      "category": "Early Learning",
+      "duration": "0:21",
+      "caption": "Warm educators gently guiding children through blocks, drawing, and discovery."
+    }
+  ]
+}

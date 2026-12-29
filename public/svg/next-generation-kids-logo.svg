@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" role="img" aria-label="Next Generation Kids logo">
+  <defs>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7c85c"/>
+      <stop offset="100%" stop-color="#e8823c"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#699f6f"/>
+      <stop offset="100%" stop-color="#48754e"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft warm backdrop halo -->
+  <circle cx="54" cy="54" r="46" fill="#f7cfb6" opacity="0.45"/>
+  <!-- Sun rays -->
+  <g stroke="#e8823c" stroke-width="4.5" stroke-linecap="round">
+    <path d="M54 14V6"/>
+    <path d="M54 102v-6"/>
+    <path d="M16 52H8"/>
+    <path d="M100 52h-8"/>
+    <path d="M27 25l-6-6"/>
+    <path d="M87 85l-6-6"/>
+    <path d="M81 25l6-6"/>
+    <path d="M21 85l6-6"/>
+  </g>
+  <!-- Glowing sun -->
+  <circle cx="54" cy="48" r="24" fill="url(#sunGrad)"/>
+  <!-- Playful sprout/leaf rising from the book -->
+  <path d="M54 50c-2-10 4-17 12-18-1 9-5 16-12 18z" fill="#54855a"/>
+  <path d="M54 50c1-9-4-15-11-16 1 8 5 14 11 16z" fill="#6ca072"/>
+  <!-- Open book -->
+  <path d="M24 52q15-9 30 1v31q-15-9-30 0z" fill="#fcfaf1" stroke="url(#leafGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M54 53q15-10 30-1v32q-15-9-30 0z" fill="#fcfaf1" stroke="url(#leafGrad)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M54 53v31" stroke="#48754e" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Subtle page lines -->
+  <g stroke="#c6d6c7" stroke-width="2" stroke-linecap="round">
+    <path d="M31 61q8-3 16 1"/>
+    <path d="M31 69q8-3 16 1"/>
+    <path d="M61 62q8-4 16-1"/>
+    <path d="M61 70q8-4 16-1"/>
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="116" y="47" font-family="Quicksand, Nunito, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="0.4" fill="#1d3525">Next Generation</text>
+  <text x="116" y="79" font-family="Quicksand, Nunito, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="3.5" fill="#e8823c">KIDS</text>
+  <line x1="208" y1="62" x2="208" y2="80" stroke="#c8d5c9" stroke-width="2"/>
+  <text x="220" y="75" font-family="Nunito, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#54855a">PLAY · LEARN · GROW</text>
+</svg>

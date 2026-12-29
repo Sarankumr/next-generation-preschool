@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Next Generation Preschool lotus emblem">
+  <circle cx="60" cy="60" r="56" fill="#fcfbf7" stroke="#cfa53b" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Outer rose petals -->
+  <path d="M60 83 C40 73, 24 62, 22 44 C36 42, 50 52, 60 66 Z" fill="none" stroke="#e06b72" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M60 83 C80 73, 96 62, 98 44 C84 42, 70 52, 60 66 Z" fill="none" stroke="#e06b72" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Center gold lotus crown -->
+  <path d="M60 22 C44 37, 41 58, 60 80 C79 58, 76 37, 60 22 Z" fill="none" stroke="#cfa53b" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M40 31 C33 46, 39 67, 60 80" fill="none" stroke="#cfa53b" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M80 31 C87 46, 81 67, 60 80" fill="none" stroke="#cfa53b" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Star -->
+  <path d="M60 39 l2.4 4.8 5.3.8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#cfa53b"/>
+  <!-- Two joyful silhouettes -->
+  <circle cx="51" cy="56" r="3.4" fill="#cfa53b"/>
+  <circle cx="69" cy="56" r="3.4" fill="#e06b72"/>
+  <path d="M51 61 v11 m0-8 l6-5 m-6 5 l-5 4" stroke="#cfa53b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 61 v11 m0-8 l-6-5 m6 5 l5 4" stroke="#e06b72" stroke-width="3" stroke-linecap="round"/>
+  <!-- Twin deep teal leaves -->
+  <path d="M60 97 C54 88, 38 83, 27 84 C34 94, 48 97, 60 97 Z" fill="#1e6f62"/>
+  <path d="M60 97 C66 88, 82 83, 93 84 C86 94, 72 97, 60 97 Z" fill="#1e6f62"/>
+</svg>
