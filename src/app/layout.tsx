@@ -5,6 +5,8 @@ import OfferBanner from "@/components/banner/offer-banner";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
 import WhatsAppWidget from "@/components/whatsapp-widget";
+import { Toaster } from "sonner";
+import OfferHeaderHighlight from "@/components/banner/offer-header-highlight";
 
 const nunito = Nunito({
   subsets: ["latin"],
@@ -31,11 +33,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${nunito.variable} ${quicksand.variable}`}>
       <body className="antialiased bg-[#fcfaf1] text-[#1e2d3d]">
-        <OfferBanner />
+        <OfferHeaderHighlight />
         <Navbar />
         <main>{children}</main>
         <Footer />
         <WhatsAppWidget />
+        <Toaster position="top-right" richColors closeButton />
       </body>
     </html>
   );

@@ -1,399 +1,438 @@
 {
-  "brand": {
-    "name": "Next Generation Kids",
-    "fullName": "Next Generation Preschool",
-    "tagline": "A warm, joyful preschool where little learners explore, make friends, and grow with confidence.",
-    "logo": "/image/next-gen-logo.jpg",
-    "logoPng": "/image/next-gen-logo.jpg",
-    "favicon": "/svg/next-generation-kids-favicon.svg",
-    "phone": "+91 98765 43210",
-    "phoneHref": "tel:+919876543210",
-    "whatsapp": "919876543210",
-    "email": "admissions@nextgenpreschool.edu.in",
-    "address": "12 Lotus Avenue, Anna Nagar, Ramanathapuram, Tamil Nadu 623501",
-    "shortAddress": "Next Generation Kids Campus",
-    "hours": "Mon – Sat: 8:30 AM – 4:00 PM",
-    "rating": {
-      "score": "4.9",
-      "totalReviews": 480,
-      "happyFamilies": "Over 120+ happy families",
-      "platform": "Google Verified Parent Reviews"
-    }
-  },
-  "quotes": [
-    {
-      "text": "Play is the highest form of research — every giggling discovery today builds a confident thinker tomorrow.",
-      "author": "Next Generation Preschool Philosophy"
+    "brand": {
+        "name": "Next Generation Kids",
+        "fullName": "Next Generation Preschool",
+        "tagline": "A warm, joyful preschool where little learners explore, make friends, and grow with confidence.",
+        "logo": "/image/next-gen-logo.png",
+        "logoPng": "/image/next-gen-logo.png",
+        "favicon": "/svg/next-generation-kids-favicon.svg",
+        "phone": "+91 98765 43210",
+        "phoneHref": "tel:+919876543210",
+        "whatsapp": "919876543210",
+        "email": "admissions@nextgenpreschool.edu.in",
+        "address": "12 Lotus Avenue, Anna Nagar, Ramanathapuram, Tamil Nadu 623501",
+        "shortAddress": "Next Generation Kids Campus",
+        "hours": "Mon – Sat: 8:30 AM – 4:00 PM",
+        "rating": {
+            "score": "4.9",
+            "totalReviews": 480,
+            "happyFamilies": "Over 120+ happy families",
+            "platform": "Google Verified Parent Reviews"
+        }
     },
-    {
-      "text": "Every child is a different kind of flower, and all together they make this world a beautiful garden.",
-      "author": "Early Childhood Wisdom"
-    },
-    {
-      "text": "Small hands, big dreams, and a safe place to bloom — that is the promise of every morning at our campus.",
-      "author": "Our Educators' Promise"
-    },
-    {
-      "text": "Children must be taught how to think, not what to think — through wonder, kindness, and joyful exploration.",
-      "author": "Montessori Inspiration"
-    }
-  ],
-  "offerBanner": {
-    "enabled": true,
-    "badge": "ADMISSIONS OPEN 2026–27",
-    "text": "Early Bird Offer: 15% Off Annual Registration Fee + Free Discovery Kit for enrollments before January 31.",
-    "discountCode": "EARLYBIRD26",
-    "ctaText": "Claim Offer",
-    "ctaLink": "/contact?offer=EARLYBIRD26"
-  },
-  "hero": {
-    "eyebrow": "Rooted in Care · Admissions Open",
-    "line1": "Rooted in Care,",
-    "line2Prefix": "Growing with ",
-    "highlightWord": "Love",
-    "subtitle": "A warm, joyful preschool where little learners explore, make friends, and grow with confidence.",
-    "primaryCta": "Schedule a Tour",
-    "primaryHref": "/contact",
-    "secondaryCta": "Explore Programs",
-    "secondaryHref": "/programs",
-    "heroImage": "/image/preschool-classroom.png",
-    "accredTitle": "Safe & Caring Early Learning",
-    "accredSub": "CCTV-Enabled · Trained Educators",
-    "floatEmoji": "🌱",
-    "floatTitle": "Admissions Open",
-    "floatSub": "Playgroup · Nursery · LKG · UKG",
-    "highlights": [
-      {
-        "value": "12+",
-        "label": "Years of Legacy"
-      },
-      {
-        "value": "1,400+",
-        "label": "Happy Alumni"
-      },
-      {
-        "value": "1:8",
-        "label": "Teacher-Child Ratio"
-      },
-      {
-        "value": "100%",
-        "label": "CCTV & Safe Campus"
-      }
-    ]
-  },
-  "programs": [
-    {
-      "id": "playgroup",
-      "name": "Little Lotus (Playgroup)",
-      "shortName": "Playgroup",
-      "age": "1.5 – 2.5 Years",
-      "icon": "/svg/playgroup-icon.svg",
-      "ratio": "1:6 Ratio",
-      "timing": "9:00 AM – 12:00 PM",
-      "accent": "#e8823c",
-      "bgTint": "#fff4ea",
-      "description": "Sensory discovery, music, gentle socialization, and motor-skill play in a warm, home-like studio.",
-      "focusAreas": [
-        "Sensory & Tactile Play",
-        "Music, Rhythm & Movement",
-        "Gentle Socialization",
-        "Fine & Gross Motor Skills"
-      ]
-    },
-    {
-      "id": "nursery",
-      "name": "Blooming Buds (Nursery)",
-      "shortName": "Nursery",
-      "age": "2.5 – 3.5 Years",
-      "icon": "/svg/nursery-icon.svg",
-      "ratio": "1:8 Ratio",
-      "timing": "9:00 AM – 12:30 PM",
-      "accent": "#54855a",
-      "bgTint": "#eef6ea",
-      "description": "Early phonics, storytelling, number sense, creative arts, and independent life skills.",
-      "focusAreas": [
-        "Early Phonics & Vocabulary",
-        "Interactive Storytelling",
-        "Playful Number Sense",
-        "Art, Craft & Self-Care"
-      ]
-    },
-    {
-      "id": "lkg",
-      "name": "Rising Stars (LKG)",
-      "shortName": "LKG",
-      "age": "3.5 – 4.5 Years",
-      "icon": "/svg/school-books-icon.svg",
-      "ratio": "1:8 Ratio",
-      "timing": "9:00 AM – 1:00 PM",
-      "accent": "#85659b",
-      "bgTint": "#f4eff8",
-      "description": "Structured Montessori & play-way curriculum building language fluency, logic, and teamwork.",
-      "focusAreas": [
-        "Language Fluency & Reading",
-        "Montessori Math Materials",
-        "Nature & Science Discovery",
-        "Collaborative Teamwork"
-      ]
-    },
-    {
-      "id": "ukg",
-      "name": "Future Leaders (UKG)",
-      "shortName": "UKG",
-      "age": "4.5 – 6 Years",
-      "icon": "/svg/school-books-icon.svg",
-      "ratio": "1:10 Ratio",
-      "timing": "9:00 AM – 1:30 PM",
-      "accent": "#0d2f63",
-      "bgTint": "#ecf2fa",
-      "description": "School-readiness mastery covering reading comprehension, foundational math, STEM play, and public speaking.",
-      "focusAreas": [
-        "Reading Comprehension & Writing",
-        "Foundational Math & Logic",
-        "Early STEM & Robotics Play",
-        "Confidence & Public Speaking"
-      ]
-    }
-  ],
-  "about": {
-    "eyebrow": "WELCOME TO OUR LITTLE WORLD",
-    "title": "Where little minds",
-    "highlight": "grow big dreams.",
-    "floatingTag": "Joyful Classrooms",
-    "image": "/image/preschool-classroom.png",
-    "description": "Founded with a vision to give every child a joyful, unhurried start, Next Generation Kids combines nature-connected spaces, certified educators, and holistic values that stay with children for life.",
-    "pillars": [
-      "Warm, home-like sunlit classrooms designed for curiosity",
-      "Montessori hands-on learning blended with playful discovery",
-      "Dedicated, certified educators with a caring 1:8 ratio",
-      "CCTV-enabled safe campus with strict pickup protocols"
+    "quotes": [
+        {
+            "text": "Play is the highest form of research — every giggling discovery today builds a confident thinker tomorrow.",
+            "author": "Next Generation Preschool Philosophy"
+        },
+        {
+            "text": "Every child is a different kind of flower, and all together they make this world a beautiful garden.",
+            "author": "Early Childhood Wisdom"
+        },
+        {
+            "text": "Small hands, big dreams, and a safe place to bloom — that is the promise of every morning at our campus.",
+            "author": "Our Educators' Promise"
+        },
+        {
+            "text": "Children must be taught how to think, not what to think — through wonder, kindness, and joyful exploration.",
+            "author": "Montessori Inspiration"
+        }
     ],
-    "mission": "To nurture every child's natural curiosity, emotional confidence, and love for learning within a safe, joyful, and value-rich environment.",
-    "vision": "To be the most trusted early childhood sanctuary where children blossom into compassionate, creative, and confident young learners."
-  },
-  "approach": {
-    "eyebrow": "OUR LEARNING PHILOSOPHY",
-    "title": "A Thoughtful Blend of Play & Purpose",
-    "subtitle": "We honor every child's unique pace with hands-on exploration, creative expression, and joyful routines.",
-    "items": [
-      {
-        "title": "Montessori Discovery",
-        "emoji": "🧩",
-        "description": "Tactile, self-directed materials that build concentration, independence, and real-world coordination.",
-        "color": "#54855a"
-      },
-      {
-        "title": "Language & Early Literacy",
-        "emoji": "📚",
-        "description": "Phonics, storytelling circles, and rich conversation that spark expressive reading and writing readiness.",
-        "color": "#e8823c"
-      },
-      {
-        "title": "Creative Arts & Music",
-        "emoji": "🎨",
-        "description": "Daily painting, clay work, singing, and movement sessions to unlock imagination and joy.",
-        "color": "#85659b"
-      },
-      {
-        "title": "Social & Emotional Care",
-        "emoji": "💛",
-        "description": "Kindness, sharing, empathy, and mindfulness woven naturally into every classroom interaction.",
-        "color": "#0d2f63"
-      }
-    ]
-  },
-  "dailyRhythm": {
-    "eyebrow": "A DAY WITH US",
-    "title": "Our Gentle Daily Rhythm",
-    "steps": [
-      {
-        "time": "8:30 AM",
-        "title": "Warm Welcome & Free Play",
-        "detail": "Smiling greetings, soft music, and sensory corners to settle in happily."
-      },
-      {
-        "time": "9:30 AM",
-        "title": "Morning Circle & Songs",
-        "detail": "Calendar, weather, gratitude, phonics rhymes, and group storytelling."
-      },
-      {
-        "time": "10:15 AM",
-        "title": "Hands-On Learning Studios",
-        "detail": "Montessori math, language games, art projects, and discovery tables."
-      },
-      {
-        "time": "11:15 AM",
-        "title": "Snack & Outdoor Garden",
-        "detail": "Healthy snack break followed by sunshine, balancing, and nature play."
-      },
-      {
-        "time": "12:15 PM",
-        "title": "Creative Wind-Down & Goodbye",
-        "detail": "Puppet shows, quiet reading, tidy-up habits, and joyful pick-up."
-      }
-    ]
-  },
-  "resources": {
-    "eyebrow": "FOR PARENTS",
-    "title": "Helpful Guides & Resources",
-    "subtitle": "Everything you need to feel confident about your child's first school milestone.",
-    "items": [
-      {
-        "title": "Admissions Checklist",
-        "description": "Simple guide on age eligibility, documents needed, and first-day essentials.",
-        "link": "/contact",
-        "linkText": "Request Checklist →"
-      },
-      {
-        "title": "Daily Routine & Timings",
-        "description": "Understand our flexible half-day schedules, snack policy, and pickup safety rules.",
-        "link": "/programs",
-        "linkText": "View Programs →"
-      },
-      {
-        "title": "Frequently Asked Questions",
-        "description": "Quick answers about teacher ratios, CCTV safety, curriculum, and early bird offers.",
-        "link": "/faq",
-        "linkText": "Read FAQs →"
-      }
-    ]
-  },
-  "legacy": {
-    "eyebrow": "Our Legacy & Heritage",
-    "title": "Over a Decade of Shaping Bright Beginnings",
-    "description": "Founded with a vision to give every child a joyful, unhurried start, Next Generation Kids combines nature-connected spaces, certified educators, and holistic values that stay with children for life.",
-    "milestones": [
-      {
-        "year": "2014",
-        "title": "The First Seed",
-        "detail": "Opened our doors with 18 students and a passionate team of 4 Montessori educators."
-      },
-      {
-        "year": "2018",
-        "title": "Campus Expansion",
-        "detail": "Inaugurated our eco-friendly sensory garden, mini library, and indoor movement studio."
-      },
-      {
-        "year": "2022",
-        "title": "Statewide Recognition",
-        "detail": "Honored among the Top 10 Emerging Preschools in Tamil Nadu for child-centric innovation."
-      },
-      {
-        "year": "2026",
-        "title": "Next-Gen Smart Sanctuary",
-        "detail": "Integrated parent app updates, nutrition tracking, and global STEM discovery labs."
-      }
+    "offerBanner": {
+        "enabled": true,
+        "badge": "ADMISSIONS OPEN 2026–27",
+        "text": "Early Bird Offer: 15% Off Annual Registration Fee + Free Discovery Kit for enrollments before January 31.",
+        "discountCode": "EARLYBIRD26",
+        "ctaText": "Claim Offer",
+        "ctaLink": "/contact?offer=EARLYBIRD26"
+    },
+    "hero": {
+        "eyebrow": "Rooted in Care · Admissions Open",
+        "line1": "Rooted in Care,",
+        "line2Prefix": "Growing with ",
+        "highlightWord": "Love",
+        "subtitle": "A warm, joyful preschool where little learners explore, make friends, and grow with confidence.",
+        "primaryCta": "Schedule a Tour",
+        "primaryHref": "/contact",
+        "secondaryCta": "Explore Programs",
+        "secondaryHref": "/programs",
+        "heroImage": "/image/preschool-classroom.png",
+        "accredTitle": "Safe & Caring Early Learning",
+        "accredSub": "CCTV-Enabled · Trained Educators",
+        "floatEmoji": "🌱",
+        "floatTitle": "Admissions Open",
+        "floatSub": "Playgroup · Nursery · LKG · UKG",
+        "highlights": [
+            {
+                "value": "12+",
+                "label": "Years of Legacy"
+            },
+            {
+                "value": "1,400+",
+                "label": "Happy Alumni"
+            },
+            {
+                "value": "1:8",
+                "label": "Teacher-Child Ratio"
+            },
+            {
+                "value": "100%",
+                "label": "CCTV & Safe Campus"
+            }
+        ]
+    },
+    "programs": [
+        {
+            "id": "playgroup",
+            "name": "Little Lotus (Playgroup)",
+            "shortName": "Playgroup",
+            "age": "1.5 – 2.5 Years",
+            "icon": "/svg/playgroup-icon.svg",
+            "ratio": "1:6 Ratio",
+            "timing": "9:00 AM – 12:00 PM",
+            "accent": "#e8823c",
+            "bgTint": "#fff4ea",
+            "description": "Sensory discovery, music, gentle socialization, and motor-skill play in a warm, home-like studio.",
+            "focusAreas": [
+                "Sensory & Tactile Play",
+                "Music, Rhythm & Movement",
+                "Gentle Socialization",
+                "Fine & Gross Motor Skills"
+            ]
+        },
+        {
+            "id": "nursery",
+            "name": "Blooming Buds (Nursery)",
+            "shortName": "Nursery",
+            "age": "2.5 – 3.5 Years",
+            "icon": "/svg/nursery-icon.svg",
+            "ratio": "1:8 Ratio",
+            "timing": "9:00 AM – 12:30 PM",
+            "accent": "#54855a",
+            "bgTint": "#eef6ea",
+            "description": "Early phonics, storytelling, number sense, creative arts, and independent life skills.",
+            "focusAreas": [
+                "Early Phonics & Vocabulary",
+                "Interactive Storytelling",
+                "Playful Number Sense",
+                "Art, Craft & Self-Care"
+            ]
+        },
+        {
+            "id": "lkg",
+            "name": "Rising Stars (LKG)",
+            "shortName": "LKG",
+            "age": "3.5 – 4.5 Years",
+            "icon": "/svg/school-books-icon.svg",
+            "ratio": "1:8 Ratio",
+            "timing": "9:00 AM – 1:00 PM",
+            "accent": "#85659b",
+            "bgTint": "#f4eff8",
+            "description": "Structured Montessori & play-way curriculum building language fluency, logic, and teamwork.",
+            "focusAreas": [
+                "Language Fluency & Reading",
+                "Montessori Math Materials",
+                "Nature & Science Discovery",
+                "Collaborative Teamwork"
+            ]
+        },
+        {
+            "id": "ukg",
+            "name": "Future Leaders (UKG)",
+            "shortName": "UKG",
+            "age": "4.5 – 6 Years",
+            "icon": "/svg/school-books-icon.svg",
+            "ratio": "1:10 Ratio",
+            "timing": "9:00 AM – 1:30 PM",
+            "accent": "#0d2f63",
+            "bgTint": "#ecf2fa",
+            "description": "School-readiness mastery covering reading comprehension, foundational math, STEM play, and public speaking.",
+            "focusAreas": [
+                "Reading Comprehension & Writing",
+                "Foundational Math & Logic",
+                "Early STEM & Robotics Play",
+                "Confidence & Public Speaking"
+            ]
+        }
     ],
-    "campusVideos": [
-      {
-        "src": "/videos/campus-moment-1.mp4",
-        "title": "Morning Play & Smiles"
-      },
-      {
-        "src": "/videos/campus-moment-2.mp4",
-        "title": "Creative Studio Time"
-      },
-      {
-        "src": "/videos/campus-moment-3.mp4",
-        "title": "Outdoor Exploration"
-      },
-      {
-        "src": "/videos/campus-moment-4.mp4",
-        "title": "Storytelling & Music"
-      },
-      {
-        "src": "/videos/campus-moment-5.mp4",
-        "title": "Celebrations & Joyful Moments"
-      }
+    "about": {
+        "eyebrow": "WELCOME TO OUR LITTLE WORLD",
+        "title": "Where little minds",
+        "highlight": "grow big dreams.",
+        "floatingTag": "Joyful Classrooms",
+        "image": "/image/preschool-classroom.png",
+        "description": "Founded with a vision to give every child a joyful, unhurried start, Next Generation Kids combines nature-connected spaces, certified educators, and holistic values that stay with children for life.",
+        "pillars": [
+            "Warm, home-like sunlit classrooms designed for curiosity",
+            "Montessori hands-on learning blended with playful discovery",
+            "Dedicated, certified educators with a caring 1:8 ratio",
+            "CCTV-enabled safe campus with strict pickup protocols"
+        ],
+        "mission": "To nurture every child's natural curiosity, emotional confidence, and love for learning within a safe, joyful, and value-rich environment.",
+        "vision": "To be the most trusted early childhood sanctuary where children blossom into compassionate, creative, and confident young learners."
+    },
+    "approach": {
+        "eyebrow": "OUR LEARNING PHILOSOPHY",
+        "title": "A Thoughtful Blend of Play & Purpose",
+        "subtitle": "We honor every child's unique pace with hands-on exploration, creative expression, and joyful routines.",
+        "items": [
+            {
+                "title": "Montessori Discovery",
+                "emoji": "🧩",
+                "description": "Tactile, self-directed materials that build concentration, independence, and real-world coordination.",
+                "color": "#54855a"
+            },
+            {
+                "title": "Language & Early Literacy",
+                "emoji": "📚",
+                "description": "Phonics, storytelling circles, and rich conversation that spark expressive reading and writing readiness.",
+                "color": "#e8823c"
+            },
+            {
+                "title": "Creative Arts & Music",
+                "emoji": "🎨",
+                "description": "Daily painting, clay work, singing, and movement sessions to unlock imagination and joy.",
+                "color": "#85659b"
+            },
+            {
+                "title": "Social & Emotional Care",
+                "emoji": "💛",
+                "description": "Kindness, sharing, empathy, and mindfulness woven naturally into every classroom interaction.",
+                "color": "#0d2f63"
+            }
+        ]
+    },
+    "dailyRhythm": {
+        "eyebrow": "A DAY WITH US",
+        "title": "Our Gentle Daily Rhythm",
+        "steps": [
+            {
+                "time": "8:30 AM",
+                "title": "Warm Welcome & Free Play",
+                "detail": "Smiling greetings, soft music, and sensory corners to settle in happily."
+            },
+            {
+                "time": "9:30 AM",
+                "title": "Morning Circle & Songs",
+                "detail": "Calendar, weather, gratitude, phonics rhymes, and group storytelling."
+            },
+            {
+                "time": "10:15 AM",
+                "title": "Hands-On Learning Studios",
+                "detail": "Montessori math, language games, art projects, and discovery tables."
+            },
+            {
+                "time": "11:15 AM",
+                "title": "Snack & Outdoor Garden",
+                "detail": "Healthy snack break followed by sunshine, balancing, and nature play."
+            },
+            {
+                "time": "12:15 PM",
+                "title": "Creative Wind-Down & Goodbye",
+                "detail": "Puppet shows, quiet reading, tidy-up habits, and joyful pick-up."
+            }
+        ]
+    },
+    "resources": {
+        "eyebrow": "FOR PARENTS",
+        "title": "Helpful Guides & Resources",
+        "subtitle": "Everything you need to feel confident about your child's first school milestone.",
+        "items": [
+            {
+                "title": "Admissions Checklist",
+                "description": "Simple guide on age eligibility, documents needed, and first-day essentials.",
+                "link": "/contact",
+                "linkText": "Request Checklist →"
+            },
+            {
+                "title": "Daily Routine & Timings",
+                "description": "Understand our flexible half-day schedules, snack policy, and pickup safety rules.",
+                "link": "/programs",
+                "linkText": "View Programs →"
+            },
+            {
+                "title": "Frequently Asked Questions",
+                "description": "Quick answers about teacher ratios, CCTV safety, curriculum, and early bird offers.",
+                "link": "/faq",
+                "linkText": "Read FAQs →"
+            }
+        ]
+    },
+    "legacy": {
+        "eyebrow": "Our Legacy & Heritage",
+        "title": "Over a Decade of Shaping Bright Beginnings",
+        "description": "Founded with a vision to give every child a joyful, unhurried start, Next Generation Kids combines nature-connected spaces, certified educators, and holistic values that stay with children for life.",
+        "milestones": [
+            {
+                "year": "2014",
+                "title": "The First Seed",
+                "detail": "Opened our doors with 18 students and a passionate team of 4 Montessori educators."
+            },
+            {
+                "year": "2018",
+                "title": "Campus Expansion",
+                "detail": "Inaugurated our eco-friendly sensory garden, mini library, and indoor movement studio."
+            },
+            {
+                "year": "2022",
+                "title": "Statewide Recognition",
+                "detail": "Honored among the Top 10 Emerging Preschools in Tamil Nadu for child-centric innovation."
+            },
+            {
+                "year": "2026",
+                "title": "Next-Gen Smart Sanctuary",
+                "detail": "Integrated parent app updates, nutrition tracking, and global STEM discovery labs."
+            }
+        ],
+        "campusVideos": [
+            {
+                "src": "/videos/campus-moment-1.mp4",
+                "title": "Morning Play & Smiles"
+            },
+            {
+                "src": "/videos/campus-moment-2.mp4",
+                "title": "Creative Studio Time"
+            },
+            {
+                "src": "/videos/campus-moment-3.mp4",
+                "title": "Outdoor Exploration"
+            },
+            {
+                "src": "/videos/campus-moment-4.mp4",
+                "title": "Storytelling & Music"
+            },
+            {
+                "src": "/videos/campus-moment-5.mp4",
+                "title": "Celebrations & Joyful Moments"
+            }
+        ],
+        "videos": [
+            {
+                "id": "vid-1",
+                "title": "A Day Inside Next Generation Kids",
+                "duration": "2:45",
+                "thumbnail": "/image/preschool-classroom.png",
+                "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+        ],
+        "gallery": [
+            {
+                "src": "/image/preschool-classroom.png",
+                "caption": "Sunlit Montessori Learning Studio"
+            }
+        ]
+    },
+    "achievements": [
+        {
+            "title": "Best Early Learning Campus 2025",
+            "issuer": "South India Education Excellence Awards"
+        },
+        {
+            "title": "100% Certified Montessori Faculty",
+            "issuer": "International Early Years Council"
+        },
+        {
+            "title": "Child Safety Gold Standard",
+            "issuer": "Zero-Incident Campus Certification"
+        },
+        {
+            "title": "4.9 / 5 Parent Satisfaction",
+            "issuer": "480+ Verified Google Reviews"
+        }
     ],
-    "videos": [
-      {
-        "id": "vid-1",
-        "title": "A Day Inside Next Generation Kids",
-        "duration": "2:45",
-        "thumbnail": "/image/preschool-classroom.png",
-        "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ"
-      }
+    "reviews": [
+        {
+            "name": "Priya Dharshini",
+            "role": "Parent of LKG Student",
+            "rating": 5,
+            "comment": "The warmth, hygiene, and attention to detail are unmatched. Within two months, my son started speaking confidently and looks forward to school every morning."
+        },
+        {
+            "name": "Karthik Rajendran",
+            "role": "Parent of Nursery Student",
+            "rating": 5,
+            "comment": "Truly caring environment without feeling rigid. The teachers genuinely love what they do, and the daily updates give us complete peace of mind."
+        },
+        {
+            "name": "Meenakshi Sundaram",
+            "role": "Parent of UKG Alumni",
+            "rating": 5,
+            "comment": "My daughter transitioned into Grade 1 effortlessly thanks to the phonics and logical thinking foundation built at Next Generation Kids."
+        }
     ],
-    "gallery": [
-      {
-        "src": "/image/preschool-classroom.png",
-        "caption": "Sunlit Montessori Learning Studio"
-      }
-    ]
-  },
-  "achievements": [
-    {
-      "title": "Best Early Learning Campus 2025",
-      "issuer": "South India Education Excellence Awards"
-    },
-    {
-      "title": "100% Certified Montessori Faculty",
-      "issuer": "International Early Years Council"
-    },
-    {
-      "title": "Child Safety Gold Standard",
-      "issuer": "Zero-Incident Campus Certification"
-    },
-    {
-      "title": "4.9 / 5 Parent Satisfaction",
-      "issuer": "480+ Verified Google Reviews"
+    "campusChecklist": [
+        "Guided walkthrough of classrooms & play zones",
+        "Meet our lead educators and coordinator",
+        "Fee structure, timings & Early Bird offer details",
+        "Free Discovery Kit information for new admissions"
+    ],
+    "ageOptions": [
+        "1.5 – 2.5 Years",
+        "2.5 – 3.5 Years",
+        "3.5 – 4.5 Years",
+        "4.5 – 6 Years"
+    ],
+    "visitTimeSlots": [
+        "9:30 AM – 10:30 AM",
+        "10:30 AM – 11:30 AM",
+        "11:30 AM – 12:30 PM",
+        "2:00 PM – 3:30 PM"
+    ],
+    "whatsappQuickReplies": [
+        {
+            "label": "Admissions & Offer",
+            "reply": "Admissions for 2026–27 are open! Register before Jan 31 with code EARLYBIRD26 to get 15% off the annual registration fee + a Free Discovery Kit."
+        },
+        {
+            "label": "Programs & Ages",
+            "reply": "We offer Playgroup (1.5–2.5 yrs), Nursery (2.5–3.5 yrs), LKG (3.5–4.5 yrs), and UKG (4.5–6 yrs) with a caring 1:8 teacher-child ratio."
+        },
+        {
+            "label": "School Timings",
+            "reply": "Our campus is open Monday to Saturday, 8:30 AM – 4:00 PM. Morning sessions run from 9:00 AM to 12:00 PM – 1:30 PM depending on the program."
+        },
+        {
+            "label": "Schedule a Tour",
+            "reply": "We'd love to welcome your family! Tap 'Open Full WhatsApp Chat' below or fill out our quick form on the Contact page."
+        }
+    ],
+    "offers": {
+        "enabled": true,
+        "eyebrow": "Admissions Special 2026–27",
+        "items": [
+            {
+                "id": "early-bird",
+                "badge": "Limited Time",
+                "title": "Early Bird Admission Privilege",
+                "highlight": "15% Off",
+                "subtitle": "On Annual Registration Fee + Complimentary Welcome Discovery Kit for new enrollments.",
+                "deadline": "Valid until Jan 31, 2027",
+                "ctaText": "Claim Offer Now",
+                "ctaLink": "#campus",
+                "whatsappMessage": "Hello! I would like to claim the 15% Off Early Bird Admission offer."
+            },
+            {
+                "id": "sibling-privilege",
+                "badge": "Family Benefit",
+                "title": "Sibling Enrollment Advantage",
+                "highlight": "20% Off",
+                "subtitle": "Special tuition savings for the second child joining our Playgroup, Nursery, LKG, or UKG family.",
+                "deadline": "Academic Year 2026–27",
+                "ctaText": "Enquire Now",
+                "ctaLink": "#campus",
+                "whatsappMessage": "Hello! I'm interested in the Sibling Enrollment 20% Off offer."
+            },
+            {
+                "id": "free-trial",
+                "badge": "New Parents",
+                "title": "Complimentary Trial Morning",
+                "highlight": "Free Visit",
+                "subtitle": "Let your little one experience a joyful guided activity session and meet our certified educators.",
+                "deadline": "Mon – Sat, 9:30 AM – 11:30 AM",
+                "ctaText": "Book Free Trial",
+                "ctaLink": "#campus",
+                "whatsappMessage": "Hello! I would like to book a Complimentary Trial Morning for my child."
+            }
+        ]
     }
-  ],
-  "reviews": [
-    {
-      "name": "Priya Dharshini",
-      "role": "Parent of LKG Student",
-      "rating": 5,
-      "comment": "The warmth, hygiene, and attention to detail are unmatched. Within two months, my son started speaking confidently and looks forward to school every morning."
-    },
-    {
-      "name": "Karthik Rajendran",
-      "role": "Parent of Nursery Student",
-      "rating": 5,
-      "comment": "Truly caring environment without feeling rigid. The teachers genuinely love what they do, and the daily updates give us complete peace of mind."
-    },
-    {
-      "name": "Meenakshi Sundaram",
-      "role": "Parent of UKG Alumni",
-      "rating": 5,
-      "comment": "My daughter transitioned into Grade 1 effortlessly thanks to the phonics and logical thinking foundation built at Next Generation Kids."
-    }
-  ],
-  "campusChecklist": [
-    "Guided walkthrough of classrooms & play zones",
-    "Meet our lead educators and coordinator",
-    "Fee structure, timings & Early Bird offer details",
-    "Free Discovery Kit information for new admissions"
-  ],
-  "ageOptions": [
-    "1.5 – 2.5 Years",
-    "2.5 – 3.5 Years",
-    "3.5 – 4.5 Years",
-    "4.5 – 6 Years"
-  ],
-  "visitTimeSlots": [
-    "9:30 AM – 10:30 AM",
-    "10:30 AM – 11:30 AM",
-    "11:30 AM – 12:30 PM",
-    "2:00 PM – 3:30 PM"
-  ],
-  "whatsappQuickReplies": [
-    {
-      "label": "Admissions & Offer",
-      "reply": "Admissions for 2026–27 are open! Register before Jan 31 with code EARLYBIRD26 to get 15% off the annual registration fee + a Free Discovery Kit."
-    },
-    {
-      "label": "Programs & Ages",
-      "reply": "We offer Playgroup (1.5–2.5 yrs), Nursery (2.5–3.5 yrs), LKG (3.5–4.5 yrs), and UKG (4.5–6 yrs) with a caring 1:8 teacher-child ratio."
-    },
-    {
-      "label": "School Timings",
-      "reply": "Our campus is open Monday to Saturday, 8:30 AM – 4:00 PM. Morning sessions run from 9:00 AM to 12:00 PM – 1:30 PM depending on the program."
-    },
-    {
-      "label": "Schedule a Tour",
-      "reply": "We'd love to welcome your family! Tap 'Open Full WhatsApp Chat' below or fill out our quick form on the Contact page."
-    }
-  ]
 }

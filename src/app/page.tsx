@@ -14,6 +14,7 @@ import DailyRhythm from "@/components/home/daily-rhythm";
 import TestimonialsCarousel from "@/components/home/testimonials-carousel";
 import FaqPreview from "@/components/home/faq-preview";
 import ContactForm from "@/components/contact-form";
+import OfferBanner from "@/components/banner/offer-banner";
 
 export default function HomePage() {
   const waUrl = `https://wa.me/${siteData.brand.whatsapp}?text=${encodeURIComponent(
@@ -24,6 +25,7 @@ export default function HomePage() {
     <>
       <HeroSection />
       <StatsStrip />
+      <OfferBanner />
       <ProgramsSection />
       <AboutPreview />
       <QuotesBanner />
